@@ -272,7 +272,11 @@
         "Mah Card — Executive digital business card & offline-first QR profile vault.",
         "Mah Network — Live task-manager style network monitor & speed tester."
       ],
-      "tags": ["Flutter", "Dart", "Offline-First"],
+      "tags": [
+        "Flutter",
+        "Dart",
+        "Offline-First"
+      ],
       "repo": ""
     },
     {
@@ -289,7 +293,12 @@
         "Mah Guild Life — Adventurer & Merchant Guild Branch Simulator.",
         "Business Manager — Godot 4 business management simulation."
       ],
-      "tags": ["Flutter", "Godot", "Simulation", "Systems Design"],
+      "tags": [
+        "Flutter",
+        "Godot",
+        "Simulation",
+        "Systems Design"
+      ],
       "repo": ""
     },
     {
@@ -306,7 +315,12 @@
         "Custom gameplay mods and assets for Minecraft and Rusted Warfare.",
         "Animation Director coordinating visual production for HH-Weab Club."
       ],
-      "tags": ["Creative Direction", "Narrative Writing", "Minecraft", "Rusted Warfare"],
+      "tags": [
+        "Creative Direction",
+        "Narrative Writing",
+        "Minecraft",
+        "Rusted Warfare"
+      ],
       "repo": ""
     },
     {
@@ -323,7 +337,11 @@
         "Produced announcements and graphic design materials for CSS and BSCS-B2023.",
         "Coordinated department and robotics community activities."
       ],
-      "tags": ["Student Leadership", "External Relations", "Graphic Design"],
+      "tags": [
+        "Student Leadership",
+        "External Relations",
+        "Graphic Design"
+      ],
       "repo": ""
     },
     {
@@ -340,7 +358,12 @@
         "Cosplay.ph: Cosplay Mania 2022, Cosplay Matsuri 2022 & Fanfest 2022.",
         "Anime Alliance Philippines & UNBOX LIVE: TOYCON PH 2022 & UNBOX CON 2022."
       ],
-      "tags": ["Event Staff", "Esports", "Operations", "Crowd Coordination"],
+      "tags": [
+        "Event Staff",
+        "Esports",
+        "Operations",
+        "Crowd Coordination"
+      ],
       "repo": ""
     },
     {
@@ -356,7 +379,11 @@
         "Rainchem International Inc. (Jan–May 2020): Market research and structured industry reporting.",
         "Pokémon Ascension RPG (Sep 2017–Dec 2019): Game moderation, conflict resolution, and player support."
       ],
-      "tags": ["Market Research", "Community Management", "Moderation"],
+      "tags": [
+        "Market Research",
+        "Community Management",
+        "Moderation"
+      ],
       "repo": ""
     }
   ]
