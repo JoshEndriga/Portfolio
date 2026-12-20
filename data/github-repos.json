@@ -1,0 +1,402 @@
+{
+  "syncedAt": "2026-12-20T16:17:25.975093+00:00",
+  "accounts": [
+    "JoshEndriga",
+    "Tw1sT-Official",
+    "QuadCore-023"
+  ],
+  "discoveredOrgs": [],
+  "repos": [
+    {
+      "fullName": "JoshEndriga/DaPic",
+      "owner": "JoshEndriga",
+      "name": "DaPic",
+      "title": "DaPic",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "TypeScript",
+      "description": "Open-source TypeScript repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/DaPic",
+      "homepage": "https://da-pic.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-12-18T15:40:44Z",
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/CO-LAB",
+      "owner": "JoshEndriga",
+      "name": "CO-LAB",
+      "title": "CO LAB",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Open-source JavaScript repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/CO-LAB",
+      "homepage": "https://co-lab-ochre.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-12-18T15:39:45Z",
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/MahWallet",
+      "owner": "Tw1sT-Official",
+      "name": "MahWallet",
+      "title": "MahWallet",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/MahWallet",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-18T15:15:02Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/Portfolio",
+      "owner": "JoshEndriga",
+      "name": "Portfolio",
+      "title": "Portfolio",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Open-source JavaScript repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/Portfolio",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-16T09:12:19Z",
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/Void_Space",
+      "owner": "Tw1sT-Official",
+      "name": "Void_Space",
+      "title": "Void Space",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/Void_Space",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-12T16:45:10Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/MedsTime",
+      "owner": "QuadCore-023",
+      "name": "MedsTime",
+      "title": "MedsTime",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Java",
+      "description": "Open-source Java repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/MedsTime",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-12T13:12:14Z",
+      "tags": [
+        "Java"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/izTIME",
+      "owner": "Tw1sT-Official",
+      "name": "izTIME",
+      "title": "izTIME",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/izTIME",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-12T08:22:10Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/MahCard",
+      "owner": "Tw1sT-Official",
+      "name": "MahCard",
+      "title": "MahCard",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Open-source JavaScript repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/MahCard",
+      "homepage": "https://mahcard.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-12-08T11:48:26Z",
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/MahReader",
+      "owner": "Tw1sT-Official",
+      "name": "MahReader",
+      "title": "MahReader",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Kotlin",
+      "description": "Open-source Kotlin repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/MahReader",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-11-24T15:08:07Z",
+      "tags": [
+        "Kotlin"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/MahSched",
+      "owner": "Tw1sT-Official",
+      "name": "MahSched",
+      "title": "MahSched",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Kotlin",
+      "description": "Open-source Kotlin repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/MahSched",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-11-22T15:10:03Z",
+      "tags": [
+        "Kotlin"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/DaReelBait",
+      "owner": "Tw1sT-Official",
+      "name": "DaReelBait",
+      "title": "DaReelBait",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/DaReelBait",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-11-13T12:21:57Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/MahOC",
+      "owner": "Tw1sT-Official",
+      "name": "MahOC",
+      "title": "MahOC",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/MahOC",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-11-13T02:01:17Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/A-VOID",
+      "owner": "Tw1sT-Official",
+      "name": "A-VOID",
+      "title": "A VOID",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/A-VOID",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-11-13T01:59:05Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/TCU-GATHER",
+      "owner": "JoshEndriga",
+      "name": "TCU-GATHER",
+      "title": "TCU GATHER",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/TCU-GATHER",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-11-09T03:05:15Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/NOVARA",
+      "owner": "QuadCore-023",
+      "name": "NOVARA",
+      "title": "NOVARA",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "TypeScript",
+      "description": "Open-source TypeScript repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/NOVARA",
+      "homepage": "https://novara-eight-lime.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-10-28T15:09:22Z",
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/PixelFusePH",
+      "owner": "QuadCore-023",
+      "name": "PixelFusePH",
+      "title": "PixelFusePH",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "TypeScript",
+      "description": "Open-source TypeScript repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/PixelFusePH",
+      "homepage": "https://pixel-fuse-ph.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-10-18T17:06:30Z",
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/Tw1sTHubOfficial",
+      "owner": "Tw1sT-Official",
+      "name": "Tw1sTHubOfficial",
+      "title": "Tw1sTHubOfficial",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "TypeScript",
+      "description": "Official Tw1sT Website Repository",
+      "url": "https://github.com/Tw1sT-Official/Tw1sTHubOfficial",
+      "homepage": "https://tw1st-hub-official.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-09-24T21:30:05Z",
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/U-Nailed-It",
+      "owner": "QuadCore-023",
+      "name": "U-Nailed-It",
+      "title": "U Nailed It",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "A Website that has a static header and navigation bar. Can also scroll in the main page.",
+      "url": "https://github.com/QuadCore-023/U-Nailed-It",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-06-19T01:40:55Z",
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/Sapid",
+      "owner": "JoshEndriga",
+      "name": "Sapid",
+      "title": "Sapid",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "Repository",
+      "description": "Open-source Repository repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/Sapid",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-05-04T06:56:44Z",
+      "tags": [
+        "Repository"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/University-Lost-and-Found",
+      "owner": "QuadCore-023",
+      "name": "University-Lost-and-Found",
+      "title": "University Lost and Found",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "TypeScript",
+      "description": "Open-source TypeScript repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/University-Lost-and-Found",
+      "homepage": "https://university-lost-and-found-orpin.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-04-22T23:56:18Z",
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/Interactive-Mobile-Polling-and-Consensus-Tool",
+      "owner": "QuadCore-023",
+      "name": "Interactive-Mobile-Polling-and-Consensus-Tool",
+      "title": "Interactive Mobile Polling and Consensus Tool",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Java",
+      "description": "Open-source Java repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/Interactive-Mobile-Polling-and-Consensus-Tool",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-03-25T13:45:22Z",
+      "tags": [
+        "Java"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/QuadCore_023-Endriga",
+      "owner": "JoshEndriga",
+      "name": "QuadCore_023-Endriga",
+      "title": "QuadCore 023 Endriga",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "Repository",
+      "description": "Open-source Repository repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/QuadCore_023-Endriga",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-03-24T05:00:00Z",
+      "tags": [
+        "Repository"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/Library-Management-System",
+      "owner": "QuadCore-023",
+      "name": "Library-Management-System",
+      "title": "Library Management System",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "Repository",
+      "description": "Open-source Repository repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/Library-Management-System",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2025-04-07T17:10:50Z",
+      "tags": [
+        "Repository"
+      ]
+    }
+  ]
+}

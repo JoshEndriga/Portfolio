@@ -1,0 +1,363 @@
+{
+  "site": {
+    "title": "Rowell Joshua Buante Endriga — Professional Portfolio",
+    "wordmark": "Rowell Joshua B. Endriga",
+    "copyrightName": "Rowell Joshua Buante Endriga"
+  },
+  "hero": {
+    "kicker": "Bachelor of Science in Computer Science — Taguig City, Philippines",
+    "name": "Rowell Joshua Buante Endriga",
+    "lead": "Computer Science undergraduate at Taguig City University and CompTIA A+ certified IT professional with practical experience in technical support, software and mobile application development, market research, student organization leadership, and large-scale event operations.",
+    "meta": [
+      {
+        "label": "Education",
+        "value": "BS Computer Science, Taguig City University (2023 – Present)"
+      },
+      {
+        "label": "Key Credentials",
+        "value": "CompTIA A+ Core 1 & 2 • Infosys SKIPP (Design Thinking & ITIL)"
+      },
+      {
+        "label": "Languages",
+        "value": "English, Tagalog, Japanese"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "role": "External Vice-President & PIO – External",
+      "date": "May 2024 – Jul 2025",
+      "org": "RoboTCU & Computer Science Society, Taguig City University",
+      "description": "Represented both university organizations in external partnerships and inter-school collaborations while managing official communications and promotional materials (including BSCS-B2023)."
+    },
+    {
+      "role": "Event Staff",
+      "date": "Apr 2022 – Present",
+      "org": "Anime Alliance Philippines & Partner Organizers",
+      "description": "Supported on-site operations, attendee assistance, registration, and crowd coordination for major Philippine conventions including TOYCON PH, ESGS & REV Major (Gariath Concepts), Cosplay Mania / Cosplay Matsuri / Fanfest (Cosplay.ph), and UNBOX CON (UNBOX LIVE)."
+    },
+    {
+      "role": "Market Research",
+      "date": "Jan 2020 – May 2020",
+      "org": "Rainchem International Inc.",
+      "description": "Conducted structured market research, gathered industry and product insights, and compiled reports to support internal business decision-making."
+    },
+    {
+      "role": "Game Moderator & Community Manager",
+      "date": "Sep 2017 – Dec 2019",
+      "org": "Pokémon Ascension RPG",
+      "description": "Moderated online player communities, enforced community standards, resolved user inquiries, and maintained constructive community engagement."
+    },
+    {
+      "role": "Game / Creative Director, Lead Designer & Writer",
+      "date": "Indie Project",
+      "org": "Unreleased Indie Game Development Team",
+      "description": "Directed creative vision, core gameplay systems, design documentation, and narrative writing."
+    }
+  ],
+  "education": [
+    {
+      "school": "Taguig City University",
+      "date": "2023 – Present",
+      "degree": "Bachelor of Science in Computer Science (BSCS)",
+      "details": "External Vice-President (RoboTCU), Public Information Officer – External (Computer Science Society & BSCS-B2023), and recipient of Certification of Recognition at the Taguig City University 2nd Research Symposium."
+    },
+    {
+      "school": "Asian Institute of Computer Studies – Bicutan",
+      "date": "2018 – 2020",
+      "degree": "Senior High School – Information and Communication Technology (ICT)",
+      "details": "Research Leader for Senior High School Research Study, Certificate of Recognition recipient, and Animation & Coding Hackathon participant."
+    }
+  ],
+  "certifications": [
+    {
+      "title": "CompTIA A+ Core 1 & Core 2",
+      "issuer": "Certification — CompTIA"
+    },
+    {
+      "title": "Infosys Training Program (SKIPP)",
+      "issuer": "Completed Training — Design Thinking & ITIL Foundation"
+    },
+    {
+      "title": "Taguig City University 2nd Research Symposium",
+      "issuer": "Certification of Recognition"
+    },
+    {
+      "title": "UI / UX Design Certificate",
+      "issuer": "Great Learning Academy"
+    },
+    {
+      "title": "Java, HTML & Tech for Everyone",
+      "issuer": "Certificates — Sololearn"
+    },
+    {
+      "title": "AICS Recognition & Animation / Coding Hackathon",
+      "issuer": "Asian Institute of Computer Studies"
+    }
+  ],
+  "documents": {
+    "resumePdf": "assets/docs/Rowell_Joshua_Endriga_Resume.pdf",
+    "resumeDocx": "assets/docs/Rowell_Joshua_Endriga_Resume.docx",
+    "cvPdf": "assets/docs/Rowell_Joshua_Endriga_CV.pdf",
+    "cvDocx": "assets/docs/Rowell_Joshua_Endriga_CV.docx"
+  },
+  "skills": [
+    {
+      "group": "IT, Research & Operations",
+      "items": "CompTIA A+ Technical Support, ITIL Foundation, Design Thinking, Market Research, Project Management, Community Management, Event Operations"
+    },
+    {
+      "group": "Mobile & Software Development",
+      "items": "Flutter, Dart, Android Studio, Kotlin, Jetpack Compose, Java, Offline-First Mobile Architecture"
+    },
+    {
+      "group": "Web & UI/UX Design",
+      "items": "Next.js, React, TypeScript, Tailwind CSS, HTML, CSS, JavaScript, UI/UX Design, Graphic Design"
+    },
+    {
+      "group": "Game Development & Creative",
+      "items": "Unity (C#), Godot Engine, Game Design, Creative Direction, Narrative Writing, Game Modding, Animation Direction"
+    }
+  ],
+  "contact": {
+    "lead": "Available for IT support, junior software and mobile development, UI/UX design, research, and event operations opportunities.",
+    "email": "RowellJoshuaEndriga@gmail.com",
+    "phone": "0999-320-3309",
+    "address": "Barangay Tanyag, Taguig City, Metro Manila, Philippines"
+  },
+  "githubSync": {
+    "primaryUsername": "JoshEndriga",
+    "autoDiscoverOrgs": true,
+    "accounts": [
+      "JoshEndriga",
+      "Tw1sT-Official",
+      "QuadCore-023"
+    ],
+    "extraRepos": [
+      "3B-G-X/OPERATION-Survival-Prototype",
+      "CarlGiovani/U-Nailed-It-"
+    ],
+    "hiddenRepos": [
+      "JoshEndriga/Portfolio",
+      "QuadCore-023/Testing"
+    ]
+  },
+  "repoOverrides": {
+    "JoshEndriga/TCU-GATHER": {
+      "title": "TCU: GATHER",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Flutter / Dart",
+      "summary": "Campus event management, automated QR attendance tracking, and mother-organization clearance validation for Taguig City University."
+    },
+    "Tw1sT-Official/Void_Space": {
+      "title": "Void Space",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Flutter / Dart",
+      "summary": "Offline file explorer with instant local transfer, gesture-controlled media playback, and built-in document/media reader."
+    },
+    "Tw1sT-Official/MahReader": {
+      "title": "Mah Reader",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Kotlin / Jetpack Compose",
+      "summary": "Full-screen Light Novel & PDF True Dark Mode reader with selective color preservation built in Kotlin and Jetpack Compose."
+    },
+    "Tw1sT-Official/MahSched": {
+      "title": "Mah Sched",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Kotlin / Compose Glance",
+      "summary": "Weekly scheduling and recurring daily habits app with Android home-screen widgets powered by Jetpack Compose Glance."
+    },
+    "QuadCore-023/MedsTime": {
+      "title": "MedsTime",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Flutter & Android Studio",
+      "summary": "Medication schedule and reminder app designed to help users stay consistent with daily doses."
+    },
+    "QuadCore-023/Interactive-Mobile-Polling-and-Consensus-Tool": {
+      "title": "IMPACT",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Flutter & Android Studio",
+      "summary": "Interactive Mobile Polling And Consensus Tool for group decision-making and student voting."
+    },
+    "Tw1sT-Official/izTIME": {
+      "title": "izTIME! (PingMeh)",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Flutter & Android Studio",
+      "summary": "Custom alarm and time-alert mobile utility evolved from the PingMeh Android project into Flutter."
+    },
+    "Tw1sT-Official/MahOC": {
+      "title": "Mah OC",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Flutter / Dart",
+      "summary": "Original Character (OC) vault and world-building companion app for writers, artists, and game designers."
+    },
+    "QuadCore-023/AralTayo": {
+      "title": "Aral Tayo!",
+      "category": "games",
+      "typeLabel": "Game • Thesis",
+      "stack": "Unity / C#",
+      "summary": "Educational Unity game developed as an undergraduate Computer Science thesis project."
+    },
+    "3B-G-X/OPERATION-Survival-Prototype": {
+      "title": "Operation: Survival",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Godot 4",
+      "summary": "Survival game prototype set in Barangay Tanyag, built in Godot Engine."
+    },
+    "Tw1sT-Official/A-VOID": {
+      "title": "A-VOID",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Flutter / Dart",
+      "summary": "Fast-paced mobile arcade game built with Flutter."
+    },
+    "Tw1sT-Official/DaReelBait": {
+      "title": "Da Reel Bait",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Flutter / Dart",
+      "summary": "Mobile fishing game built in Flutter with custom catch mechanics and progression."
+    },
+    "QuadCore-023/University-Lost-and-Found": {
+      "title": "TCU Lost & Found",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "Next.js • TypeScript • Tailwind",
+      "summary": "Web platform for reporting, searching, and claiming lost items across Taguig City University."
+    },
+    "QuadCore-023/NOVARA": {
+      "title": "NOVARA Admin Portal",
+      "category": "web",
+      "typeLabel": "Web Dashboard",
+      "stack": "React • TypeScript • Tailwind",
+      "summary": "React and TypeScript admin dashboard built alongside the Novara Unity project."
+    },
+    "QuadCore-023/PixelFusePH": {
+      "title": "PixelFuse PH",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "Next.js • TypeScript • Tailwind",
+      "summary": "Modern Next.js and Tailwind CSS web platform built collaboratively under QuadCore."
+    },
+    "CarlGiovani/U-Nailed-It-": {
+      "title": "U-Nailed-It!",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "React • Vite",
+      "summary": "Interactive web application developed collaboratively using React and Vite."
+    }
+  },
+  "manualProjects": [
+    {
+      "id": "twist-utilities",
+      "category": "mobile",
+      "typeLabel": "Mobile Suite",
+      "stack": "Flutter / Dart",
+      "title": "Tw1sT Utility Suite",
+      "meta": "Tw1sT Hub • Mah Wallet • Mah Card • Mah Network",
+      "summary": "Collection of offline-first personal Android apps: squad hub, PHP cash/loan tracker, QR business card vault, and live network monitor.",
+      "description": "A cohesive suite of custom Flutter utility applications built for daily personal productivity.",
+      "highlights": [
+        "Tw1sT Hub — Private gaming community & squad command center.",
+        "Mah Wallet — Offline physical cash, e-wallet & borrow/loan tracker in PHP.",
+        "Mah Card — Executive digital business card & offline-first QR profile vault.",
+        "Mah Network — Live task-manager style network monitor & speed tester."
+      ],
+      "tags": ["Flutter", "Dart", "Offline-First"],
+      "repo": ""
+    },
+    {
+      "id": "twist-originals",
+      "category": "games",
+      "typeLabel": "Games",
+      "stack": "Flutter & Godot",
+      "title": "Mirai Senso, Currency Wars, Mah Guild Life & Business Manager",
+      "meta": "Original Strategy & Simulation Builds",
+      "summary": "Original strategy, high-roller debt, adventurer guild branch simulator, and Godot business management games.",
+      "description": "A collection of original simulation and strategy games exploring economy loops, management systems, and custom UI.",
+      "highlights": [
+        "Mirai Senso (未来戦争) & Currency Wars: High Roller Debt — Flutter strategy & economy games.",
+        "Mah Guild Life — Adventurer & Merchant Guild Branch Simulator.",
+        "Business Manager — Godot 4 business management simulation."
+      ],
+      "tags": ["Flutter", "Godot", "Simulation", "Systems Design"],
+      "repo": ""
+    },
+    {
+      "id": "indie-and-modding",
+      "category": "games",
+      "typeLabel": "Game Dev & Modding",
+      "stack": "Design • Writing • Modding",
+      "title": "Indie Game Direction, Modding & Animation",
+      "meta": "Unreleased Indie Game • Minecraft • Rusted Warfare • HH-Weab Club",
+      "summary": "Game/Creative Director, Lead Designer & Writer for an unreleased indie game; custom mods for Minecraft & Rusted Warfare; Animation Director for HH-Weab Club.",
+      "description": "Hands-on creative leadership across indie game production, community game modding, and club animation projects.",
+      "highlights": [
+        "Game/Creative Director, Lead Designer & Writer for an unreleased indie title.",
+        "Custom gameplay mods and assets for Minecraft and Rusted Warfare.",
+        "Animation Director coordinating visual production for HH-Weab Club."
+      ],
+      "tags": ["Creative Direction", "Narrative Writing", "Minecraft", "Rusted Warfare"],
+      "repo": ""
+    },
+    {
+      "id": "robotcu-css",
+      "category": "leadership",
+      "typeLabel": "Leadership",
+      "stack": "External VP • PIO",
+      "title": "RoboTCU & Computer Science Society",
+      "meta": "Taguig City University • May 2024 – July 2025",
+      "summary": "External Vice-President of RoboTCU and PIO – External for Computer Science Society & BSCS-B2023.",
+      "description": "Served in dual student leadership roles handling external partnerships, inter-school collaborations, official announcements, and promotional graphics.",
+      "highlights": [
+        "Managed external relations and inter-school coordination for RoboTCU.",
+        "Produced announcements and graphic design materials for CSS and BSCS-B2023.",
+        "Coordinated department and robotics community activities."
+      ],
+      "tags": ["Student Leadership", "External Relations", "Graphic Design"],
+      "repo": ""
+    },
+    {
+      "id": "ph-conventions",
+      "category": "leadership",
+      "typeLabel": "Event Operations",
+      "stack": "7+ Flagship Events",
+      "title": "Philippine Gaming & Esports Conventions",
+      "meta": "Event Staff • April 2022 – Present",
+      "summary": "On-site operations across ESGS, REV Major, TOYCON PH, Cosplay Mania, Cosplay Matsuri, Fanfest, and UNBOX CON.",
+      "description": "Supported high-volume convention logistics, crowd flow, and attendee assistance for Anime Alliance Philippines, Gariath Concepts, Cosplay.ph, and UNBOX LIVE.",
+      "highlights": [
+        "Gariath Concepts: ESGS 2022 & REV Major 2022.",
+        "Cosplay.ph: Cosplay Mania 2022, Cosplay Matsuri 2022 & Fanfest 2022.",
+        "Anime Alliance Philippines & UNBOX LIVE: TOYCON PH 2022 & UNBOX CON 2022."
+      ],
+      "tags": ["Event Staff", "Esports", "Operations", "Crowd Coordination"],
+      "repo": ""
+    },
+    {
+      "id": "rainchem-and-community",
+      "category": "leadership",
+      "typeLabel": "Research & Community",
+      "stack": "Corporate & Online",
+      "title": "Rainchem International & Pokémon Ascension RPG",
+      "meta": "Market Research (2020) • Community Manager (2017 – 2019)",
+      "summary": "Corporate market research for Rainchem International Inc. and 2+ years moderating & managing Pokémon Ascension RPG.",
+      "description": "Combined analytical market research experience in a corporate environment with multi-year online community leadership.",
+      "highlights": [
+        "Rainchem International Inc. (Jan–May 2020): Market research and structured industry reporting.",
+        "Pokémon Ascension RPG (Sep 2017–Dec 2019): Game moderation, conflict resolution, and player support."
+      ],
+      "tags": ["Market Research", "Community Management", "Moderation"],
+      "repo": ""
+    }
+  ]
+}

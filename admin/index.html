@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio Admin CMS — Rowell Joshua B. Endriga</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <!-- Login View -->
+  <section class="login-wrap" id="loginView">
+    <div class="login-card">
+      <div class="login-brand">
+        <span class="brand-tri" aria-hidden="true"></span>
+        <span>Portfolio CMS</span>
+      </div>
+      <h1>Admin Sign In</h1>
+      <p class="muted">Sign in to manage your portfolio content, GitHub sync, and Resume/CV files.</p>
+
+      <form id="loginForm" class="stack">
+        <label class="field">
+          <span>Username</span>
+          <input type="text" id="loginUser" autocomplete="username" required placeholder="admin" />
+        </label>
+        <label class="field">
+          <span>Password</span>
+          <input type="password" id="loginPass" autocomplete="current-password" required placeholder="••••••••" />
+        </label>
+        <p class="error-msg" id="loginError" hidden></p>
+        <button type="submit" class="btn btn-primary btn-full">Sign In</button>
+      </form>
+
+      <div class="login-footer">
+        <a href="../" class="link-muted">&larr; Back to Portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dashboard View -->
+  <div class="app-shell" id="adminApp" hidden>
+    <header class="topbar">
+      <div class="topbar-left">
+        <span class="brand-tri" aria-hidden="true"></span>
+        <strong>Portfolio Admin CMS</strong>
+        <span class="pill-status" id="ghStatusBadge">GitHub: Not Connected</span>
+      </div>
+      <div class="topbar-right">
+        <a href="../" target="_blank" rel="noopener" class="btn btn-outline btn-sm">View Site &rarr;</a>
+        <button type="button" class="btn btn-outline btn-sm" id="syncGithubBtn">Sync GitHub Now</button>
+        <button type="button" class="btn btn-primary btn-sm" id="publishBtn">Save &amp; Publish</button>
+        <button type="button" class="btn btn-ghost btn-sm" id="logoutBtn">Sign Out</button>
+      </div>
+    </header>
+
+    <div class="workspace">
+      <aside class="sidebar">
+        <button type="button" class="side-tab active" data-panel="general">General &amp; Hero</button>
+        <button type="button" class="side-tab" data-panel="experience">Experience &amp; Education</button>
+        <button type="button" class="side-tab" data-panel="skills">Certs &amp; Skills</button>
+        <button type="button" class="side-tab" data-panel="github">GitHub Sync &amp; Repos</button>
+        <button type="button" class="side-tab" data-panel="manual">Manual Projects</button>
+        <button type="button" class="side-tab" data-panel="docs">Resume &amp; CV Upload</button>
+        <button type="button" class="side-tab" data-panel="account">Account &amp; GitHub Token</button>
+      </aside>
+
+      <main class="main-panel">
+        <!-- Panel 1: General & Hero -->
+        <section class="panel active" id="panel-general">
+          <div class="panel-head">
+            <h2>General, Hero &amp; Contact</h2>
+            <p class="muted">Edit your landing page headline, formal summary, header metadata, and contact details.</p>
+          </div>
+
+          <div class="card stack">
+            <h3>Site &amp; Hero</h3>
+            <div class="grid-2">
+              <label class="field">
+                <span>Browser Title</span>
+                <input type="text" id="f_siteTitle" />
+              </label>
+              <label class="field">
+                <span>Top Wordmark</span>
+                <input type="text" id="f_wordmark" />
+              </label>
+            </div>
+            <label class="field">
+              <span>Hero Kicker</span>
+              <input type="text" id="f_heroKicker" />
+            </label>
+            <label class="field">
+              <span>Full Name (H1)</span>
+              <input type="text" id="f_heroName" />
+            </label>
+            <label class="field">
+              <span>Formal Summary Paragraph</span>
+              <textarea id="f_heroLead" rows="4"></textarea>
+            </label>
+          </div>
+
+          <div class="card stack">
+            <div class="row-between">
+              <h3>Hero Summary Highlights (3 Columns)</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="addHeroMetaBtn">+ Add Highlight</button>
+            </div>
+            <div id="heroMetaEditor" class="stack"></div>
+          </div>
+
+          <div class="card stack">
+            <h3>Contact Information</h3>
+            <label class="field">
+              <span>Contact Intro</span>
+              <textarea id="f_contactLead" rows="2"></textarea>
+            </label>
+            <div class="grid-2">
+              <label class="field">
+                <span>Email</span>
+                <input type="email" id="f_contactEmail" />
+              </label>
+              <label class="field">
+                <span>Phone</span>
+                <input type="text" id="f_contactPhone" />
+              </label>
+            </div>
+            <label class="field">
+              <span>Address</span>
+              <input type="text" id="f_contactAddress" />
+            </label>
+          </div>
+        </section>
+
+        <!-- Panel 2: Experience & Education -->
+        <section class="panel" id="panel-experience">
+          <div class="panel-head">
+            <h2>Experience &amp; Education</h2>
+            <p class="muted">Manage your formal work history, student leadership roles, and academic background.</p>
+          </div>
+
+          <div class="card stack">
+            <div class="row-between">
+              <h3>Experience &amp; Leadership</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="addExpBtn">+ Add Role</button>
+            </div>
+            <div id="expEditor" class="stack"></div>
+          </div>
+
+          <div class="card stack">
+            <div class="row-between">
+              <h3>Education</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="addEduBtn">+ Add School</button>
+            </div>
+            <div id="eduEditor" class="stack"></div>
+          </div>
+        </section>
+
+        <!-- Panel 3: Certs & Skills -->
+        <section class="panel" id="panel-skills">
+          <div class="panel-head">
+            <h2>Certifications, Training &amp; Skills</h2>
+            <p class="muted">Edit your verified certifications, completed trainings, awards, and skill groups.</p>
+          </div>
+
+          <div class="card stack">
+            <div class="row-between">
+              <h3>Certifications, Training &amp; Awards</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="addCertBtn">+ Add Credential</button>
+            </div>
+            <div id="certsEditor" class="stack"></div>
+          </div>
+
+          <div class="card stack">
+            <div class="row-between">
+              <h3>Skill Groups</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="addSkillBtn">+ Add Skill Group</button>
+            </div>
+            <div id="skillsEditor" class="stack"></div>
+          </div>
+        </section>
+
+        <!-- Panel 4: GitHub Sync & Repos -->
+        <section class="panel" id="panel-github">
+          <div class="panel-head">
+            <h2>GitHub Auto-Sync &amp; Repositories</h2>
+            <p class="muted">
+              Your portfolio automatically pulls public repositories from your GitHub account, tracked organizations,
+              and any new public organizations you join.
+            </p>
+          </div>
+
+          <div class="card stack">
+            <h3>Sync Sources</h3>
+            <div class="grid-2">
+              <label class="field">
+                <span>Primary GitHub Username</span>
+                <input type="text" id="f_ghPrimary" placeholder="JoshEndriga" />
+              </label>
+              <label class="field checkbox-field">
+                <input type="checkbox" id="f_ghAutoOrgs" />
+                <span>Auto-discover new public GitHub organizations I join</span>
+              </label>
+            </div>
+            <label class="field">
+              <span>Tracked Accounts &amp; Organizations (comma-separated)</span>
+              <input type="text" id="f_ghAccounts" placeholder="JoshEndriga, Tw1sT-Official, QuadCore-023" />
+            </label>
+            <label class="field">
+              <span>Extra External Repositories (comma-separated, owner/repo)</span>
+              <input type="text" id="f_ghExtra" placeholder="CarlGiovani/U-Nailed-It-" />
+            </label>
+          </div>
+
+          <div class="card stack">
+            <div class="row-between">
+              <div>
+                <h3>Synced Public Repositories (<span id="repoCount">0</span>)</h3>
+                <p class="muted small" id="lastSyncInfo">Loading...</p>
+              </div>
+              <button type="button" class="btn btn-outline btn-sm" id="syncGithubBtn2">Fetch Latest from GitHub</button>
+            </div>
+            <div id="reposEditor" class="stack"></div>
+          </div>
+        </section>
+
+        <!-- Panel 5: Manual Projects -->
+        <section class="panel" id="panel-manual">
+          <div class="panel-head">
+            <h2>Manual / Private Projects</h2>
+            <p class="muted">Add projects without public GitHub repositories (local builds, indie work, events, leadership).</p>
+          </div>
+
+          <div class="card stack">
+            <div class="row-between">
+              <h3>Manual Entries</h3>
+              <button type="button" class="btn btn-outline btn-sm" id="addManualBtn">+ Add Project</button>
+            </div>
+            <div id="manualEditor" class="stack"></div>
+          </div>
+        </section>
+
+        <!-- Panel 6: Resume & CV Upload -->
+        <section class="panel" id="panel-docs">
+          <div class="panel-head">
+            <h2>Resume &amp; CV Files</h2>
+            <p class="muted">Upload updated PDF or Word (.docx) files directly to your GitHub repository.</p>
+          </div>
+
+          <div class="grid-2">
+            <div class="card stack">
+              <h3>Formal Resume</h3>
+              <label class="field">
+                <span>Upload Resume PDF (replaces live Resume PDF)</span>
+                <input type="file" id="uploadResumePdf" accept=".pdf" />
+              </label>
+              <button type="button" class="btn btn-outline btn-sm" data-upload="resumePdf">Upload Resume PDF</button>
+
+              <label class="field">
+                <span>Upload Resume Word (.docx)</span>
+                <input type="file" id="uploadResumeDocx" accept=".docx" />
+              </label>
+              <button type="button" class="btn btn-outline btn-sm" data-upload="resumeDocx">Upload Resume DOCX</button>
+            </div>
+
+            <div class="card stack">
+              <h3>Curriculum Vitae (CV)</h3>
+              <label class="field">
+                <span>Upload CV PDF (replaces live CV PDF)</span>
+                <input type="file" id="uploadCvPdf" accept=".pdf" />
+              </label>
+              <button type="button" class="btn btn-outline btn-sm" data-upload="cvPdf">Upload CV PDF</button>
+
+              <label class="field">
+                <span>Upload CV Word (.docx)</span>
+                <input type="file" id="uploadCvDocx" accept=".docx" />
+              </label>
+              <button type="button" class="btn btn-outline btn-sm" data-upload="cvDocx">Upload CV DOCX</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 7: Account & Security -->
+        <section class="panel" id="panel-account">
+          <div class="panel-head">
+            <h2>Account Security &amp; GitHub Connection</h2>
+            <p class="muted">Connect your GitHub Personal Access Token to publish changes live, and update your admin login.</p>
+          </div>
+
+          <div class="card stack">
+            <h3>GitHub Publishing Connection</h3>
+            <p class="muted small">
+              To publish edits straight from this browser to <strong>JoshEndriga/Portfolio</strong>, create a
+              <strong>Fine-Grained Personal Access Token</strong> on GitHub with
+              <strong>Repository permissions → Contents: Read and write</strong> for <code>Portfolio</code>.
+              Your token is stored <strong>only in this browser's localStorage</strong> and is never saved to GitHub.
+            </p>
+            <div class="grid-2">
+              <label class="field">
+                <span>Repository (owner/repo)</span>
+                <input type="text" id="f_ghRepo" value="JoshEndriga/Portfolio" />
+              </label>
+              <label class="field">
+                <span>Branch</span>
+                <input type="text" id="f_ghBranch" value="main" />
+              </label>
+            </div>
+            <label class="field">
+              <span>GitHub Personal Access Token (PAT)</span>
+              <input type="password" id="f_ghToken" placeholder="github_pat_..." />
+            </label>
+            <div class="row-gap">
+              <button type="button" class="btn btn-primary btn-sm" id="saveTokenBtn">Save &amp; Test Token</button>
+              <button type="button" class="btn btn-outline btn-sm" id="clearTokenBtn">Clear Token</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="downloadJsonBtn">Download portfolio.json (Offline Backup)</button>
+            </div>
+          </div>
+
+          <div class="card stack">
+            <h3>Change Admin Username &amp; Password</h3>
+            <p class="muted small">
+              Updates the SHA-256 salted credential hash in <code>data/admin-auth.json</code> (published to GitHub if connected, and saved locally).
+            </p>
+            <form id="changeAuthForm" class="stack">
+              <label class="field">
+                <span>Current Password</span>
+                <input type="password" id="authCurrentPass" required />
+              </label>
+              <div class="grid-2">
+                <label class="field">
+                  <span>New Username</span>
+                  <input type="text" id="authNewUser" required />
+                </label>
+                <label class="field">
+                  <span>New Password</span>
+                  <input type="password" id="authNewPass" required minlength="4" />
+                </label>
+              </div>
+              <label class="field">
+                <span>Confirm New Password</span>
+                <input type="password" id="authConfirmPass" required minlength="4" />
+              </label>
+              <div>
+                <button type="submit" class="btn btn-primary btn-sm">Update Login Credentials</button>
+              </div>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
