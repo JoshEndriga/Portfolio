@@ -26,11 +26,11 @@
       <form id="loginForm" class="stack">
         <label class="field">
           <span>Username</span>
-          <input type="text" id="loginUser" autocomplete="username" required placeholder="admin" />
+          <input type="text" id="loginUser" autocomplete="username" required placeholder="Enter username" />
         </label>
         <label class="field">
           <span>Password</span>
-          <input type="password" id="loginPass" autocomplete="current-password" required placeholder="••••••••" />
+          <input type="password" id="loginPass" autocomplete="current-password" required placeholder="Enter password" />
         </label>
         <p class="error-msg" id="loginError" hidden></p>
         <button type="submit" class="btn btn-primary btn-full">Sign In</button>
@@ -63,10 +63,10 @@
         <button type="button" class="side-tab active" data-panel="general">General &amp; Hero</button>
         <button type="button" class="side-tab" data-panel="experience">Experience &amp; Education</button>
         <button type="button" class="side-tab" data-panel="skills">Certs &amp; Skills</button>
-        <button type="button" class="side-tab" data-panel="github">GitHub Sync &amp; Repos</button>
+        <button type="button" class="side-tab" data-panel="github">Repositories</button>
         <button type="button" class="side-tab" data-panel="manual">Manual Projects</button>
         <button type="button" class="side-tab" data-panel="docs">Resume &amp; CV Upload</button>
-        <button type="button" class="side-tab" data-panel="account">Account &amp; GitHub Token</button>
+        <button type="button" class="side-tab" data-panel="account">Account</button>
       </aside>
 
       <main class="main-panel">
@@ -297,37 +297,8 @@
         <!-- Panel 7: Account & Security -->
         <section class="panel" id="panel-account">
           <div class="panel-head">
-            <h2>Account Security &amp; GitHub Connection</h2>
-            <p class="muted">Connect your GitHub Personal Access Token to publish changes live, and update your admin login.</p>
-          </div>
-
-          <div class="card stack">
-            <h3>GitHub Publishing Connection</h3>
-            <p class="muted small">
-              To publish edits straight from this browser to <strong>JoshEndriga/Portfolio</strong>, create a
-              <strong>Fine-Grained Personal Access Token</strong> on GitHub with
-              <strong>Repository permissions → Contents: Read and write</strong> for <code>Portfolio</code>.
-              Your token is stored <strong>only in this browser's localStorage</strong> and is never saved to GitHub.
-            </p>
-            <div class="grid-2">
-              <label class="field">
-                <span>Repository (owner/repo)</span>
-                <input type="text" id="f_ghRepo" value="JoshEndriga/Portfolio" />
-              </label>
-              <label class="field">
-                <span>Branch</span>
-                <input type="text" id="f_ghBranch" value="main" />
-              </label>
-            </div>
-            <label class="field">
-              <span>GitHub Personal Access Token (PAT)</span>
-              <input type="password" id="f_ghToken" placeholder="github_pat_..." />
-            </label>
-            <div class="row-gap">
-              <button type="button" class="btn btn-primary btn-sm" id="saveTokenBtn">Save &amp; Test Token</button>
-              <button type="button" class="btn btn-outline btn-sm" id="clearTokenBtn">Clear Token</button>
-              <button type="button" class="btn btn-ghost btn-sm" id="downloadJsonBtn">Download portfolio.json (Offline Backup)</button>
-            </div>
+            <h2>Account</h2>
+            <p class="muted">Update your admin login credentials and manage your GitHub publishing connection.</p>
           </div>
 
           <div class="card stack">
@@ -358,6 +329,35 @@
                 <button type="submit" class="btn btn-primary btn-sm">Update Login Credentials</button>
               </div>
             </form>
+          </div>
+
+          <div class="card stack">
+            <h3>GitHub Publishing Connection</h3>
+            <p class="muted small">
+              To publish edits straight from this browser to <strong>JoshEndriga/Portfolio</strong>, create a
+              <strong>Fine-Grained Personal Access Token</strong> on GitHub with
+              <strong>Repository permissions → Contents: Read and write</strong> for <code>Portfolio</code>.
+              Your token is stored <strong>only in this browser's localStorage</strong> and is never saved to GitHub.
+            </p>
+            <div class="grid-2">
+              <label class="field">
+                <span>Repository (owner/repo)</span>
+                <input type="text" id="f_ghRepo" value="JoshEndriga/Portfolio" />
+              </label>
+              <label class="field">
+                <span>Branch</span>
+                <input type="text" id="f_ghBranch" value="main" />
+              </label>
+            </div>
+            <label class="field">
+              <span>GitHub Personal Access Token (PAT)</span>
+              <input type="password" id="f_ghToken" placeholder="github_pat_..." />
+            </label>
+            <div class="row-gap">
+              <button type="button" class="btn btn-primary btn-sm" id="saveTokenBtn">Save &amp; Test Token</button>
+              <button type="button" class="btn btn-outline btn-sm" id="clearTokenBtn">Clear Token</button>
+              <button type="button" class="btn btn-ghost btn-sm" id="downloadJsonBtn">Download portfolio.json (Offline Backup)</button>
+            </div>
           </div>
         </section>
       </main>
