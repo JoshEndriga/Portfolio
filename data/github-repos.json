@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T16:31:46.549521+00:00",
+  "syncedAt": "2026-12-21T03:22:23.538286+00:00",
   "accounts": [
     "JoshEndriga",
     "Tw1sT-Official",
@@ -8,20 +8,105 @@
   "discoveredOrgs": [],
   "repos": [
     {
-      "fullName": "JoshEndriga/Portfolio",
+      "fullName": "JoshEndriga/TCU-GATHER",
       "owner": "JoshEndriga",
-      "name": "Portfolio",
-      "title": "Portfolio",
-      "category": "web",
-      "typeLabel": "Website",
-      "stack": "JavaScript",
-      "description": "Open-source JavaScript repository under JoshEndriga.",
-      "url": "https://github.com/JoshEndriga/Portfolio",
+      "name": "TCU-GATHER",
+      "title": "TCU GATHER",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/TCU-GATHER",
       "homepage": "",
       "stars": 0,
-      "updatedAt": "2026-12-20T16:31:33Z",
+      "updatedAt": "2026-12-20T17:56:59Z",
       "tags": [
-        "JavaScript"
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/Interactive-Mobile-Polling-and-Consensus-Tool",
+      "owner": "QuadCore-023",
+      "name": "Interactive-Mobile-Polling-and-Consensus-Tool",
+      "title": "Interactive Mobile Polling and Consensus Tool",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/Interactive-Mobile-Polling-and-Consensus-Tool",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-20T17:49:06Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/MedsTime",
+      "owner": "QuadCore-023",
+      "name": "MedsTime",
+      "title": "MedsTime",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Java",
+      "description": "Open-source Java repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/MedsTime",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-20T17:40:37Z",
+      "tags": [
+        "Java"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/A-VOID",
+      "owner": "Tw1sT-Official",
+      "name": "A-VOID",
+      "title": "A VOID",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/A-VOID",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-20T17:39:35Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/izTIME",
+      "owner": "Tw1sT-Official",
+      "name": "izTIME",
+      "title": "izTIME",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/izTIME",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-20T17:38:48Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/MahWallet",
+      "owner": "Tw1sT-Official",
+      "name": "MahWallet",
+      "title": "MahWallet",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/MahWallet",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-20T17:37:51Z",
+      "tags": [
+        "Dart"
       ]
     },
     {
@@ -36,9 +121,26 @@
       "url": "https://github.com/Tw1sT-Official/Void_Space",
       "homepage": "",
       "stars": 0,
-      "updatedAt": "2026-12-20T16:25:54Z",
+      "updatedAt": "2026-12-20T17:37:31Z",
       "tags": [
         "Dart"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/Portfolio",
+      "owner": "JoshEndriga",
+      "name": "Portfolio",
+      "title": "Portfolio",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Open-source JavaScript repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/Portfolio",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-20T17:00:03Z",
+      "tags": [
+        "JavaScript"
       ]
     },
     {
@@ -73,57 +175,6 @@
       "updatedAt": "2026-12-18T15:39:45Z",
       "tags": [
         "JavaScript"
-      ]
-    },
-    {
-      "fullName": "Tw1sT-Official/MahWallet",
-      "owner": "Tw1sT-Official",
-      "name": "MahWallet",
-      "title": "MahWallet",
-      "category": "mobile",
-      "typeLabel": "Mobile App",
-      "stack": "Dart",
-      "description": "Open-source Dart repository under Tw1sT-Official.",
-      "url": "https://github.com/Tw1sT-Official/MahWallet",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-12-18T15:15:02Z",
-      "tags": [
-        "Dart"
-      ]
-    },
-    {
-      "fullName": "QuadCore-023/MedsTime",
-      "owner": "QuadCore-023",
-      "name": "MedsTime",
-      "title": "MedsTime",
-      "category": "mobile",
-      "typeLabel": "Mobile App",
-      "stack": "Java",
-      "description": "Open-source Java repository under QuadCore-023.",
-      "url": "https://github.com/QuadCore-023/MedsTime",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-12-12T13:12:14Z",
-      "tags": [
-        "Java"
-      ]
-    },
-    {
-      "fullName": "Tw1sT-Official/izTIME",
-      "owner": "Tw1sT-Official",
-      "name": "izTIME",
-      "title": "izTIME",
-      "category": "mobile",
-      "typeLabel": "Mobile App",
-      "stack": "Dart",
-      "description": "Open-source Dart repository under Tw1sT-Official.",
-      "url": "https://github.com/Tw1sT-Official/izTIME",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-12-12T08:22:10Z",
-      "tags": [
-        "Dart"
       ]
     },
     {
@@ -207,40 +258,6 @@
       "homepage": "",
       "stars": 0,
       "updatedAt": "2026-11-13T02:01:17Z",
-      "tags": [
-        "Dart"
-      ]
-    },
-    {
-      "fullName": "Tw1sT-Official/A-VOID",
-      "owner": "Tw1sT-Official",
-      "name": "A-VOID",
-      "title": "A VOID",
-      "category": "games",
-      "typeLabel": "Game",
-      "stack": "Dart",
-      "description": "Open-source Dart repository under Tw1sT-Official.",
-      "url": "https://github.com/Tw1sT-Official/A-VOID",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-11-13T01:59:05Z",
-      "tags": [
-        "Dart"
-      ]
-    },
-    {
-      "fullName": "JoshEndriga/TCU-GATHER",
-      "owner": "JoshEndriga",
-      "name": "TCU-GATHER",
-      "title": "TCU GATHER",
-      "category": "mobile",
-      "typeLabel": "Mobile App",
-      "stack": "Dart",
-      "description": "Open-source Dart repository under JoshEndriga.",
-      "url": "https://github.com/JoshEndriga/TCU-GATHER",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-11-09T03:05:15Z",
       "tags": [
         "Dart"
       ]
@@ -345,23 +362,6 @@
       "updatedAt": "2026-04-22T23:56:18Z",
       "tags": [
         "TypeScript"
-      ]
-    },
-    {
-      "fullName": "QuadCore-023/Interactive-Mobile-Polling-and-Consensus-Tool",
-      "owner": "QuadCore-023",
-      "name": "Interactive-Mobile-Polling-and-Consensus-Tool",
-      "title": "Interactive Mobile Polling and Consensus Tool",
-      "category": "mobile",
-      "typeLabel": "Mobile App",
-      "stack": "Java",
-      "description": "Open-source Java repository under QuadCore-023.",
-      "url": "https://github.com/QuadCore-023/Interactive-Mobile-Polling-and-Consensus-Tool",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-03-25T13:45:22Z",
-      "tags": [
-        "Java"
       ]
     },
     {
