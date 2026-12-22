@@ -7,7 +7,7 @@
   "hero": {
     "kicker": "Bachelor of Science in Computer Science — Taguig City, Philippines",
     "name": "Rowell Joshua Buante Endriga",
-    "lead": "Computer Science undergraduate at Taguig City University and CompTIA A+ certified IT professional with practical experience in technical support, software and mobile application development, market research, student organization leadership, and large-scale event operations.",
+    "lead": "Computer Science undergraduate at Taguig City University, CompTIA A+ certified IT professional, and Founder of Tw1sT (est. 2014), with practical experience in technical support, software and mobile application development, market research, student organization leadership, and large-scale event operations.",
     "meta": [
       {
         "label": "Education",
@@ -24,6 +24,12 @@
     ]
   },
   "experience": [
+    {
+      "role": "Founder & Lead Developer",
+      "date": "Nov 2014 – Present",
+      "org": "Tw1sT",
+      "description": "Founded and lead Tw1sT (established November 30, 2014), an independent software, game development, and digital creative brand. Direct visual identity, UI/UX standards, and end-to-end development of Android/Flutter utility applications, original games, and web tools."
+    },
     {
       "role": "External Vice-President & PIO – External",
       "date": "May 2024 – Jul 2025",
