@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T03:22:23.538286+00:00",
+  "syncedAt": "2026-12-22T04:59:04.106460+00:00",
   "accounts": [
     "JoshEndriga",
     "Tw1sT-Official",
@@ -7,6 +7,142 @@
   ],
   "discoveredOrgs": [],
   "repos": [
+    {
+      "fullName": "Tw1sT-Official/Mah-Art",
+      "owner": "Tw1sT-Official",
+      "name": "Mah-Art",
+      "title": "Mah Art",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "Repository",
+      "description": "Open-source Repository repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/Mah-Art",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-21T14:05:52Z",
+      "tags": [
+        "Repository"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/Void-Singularity",
+      "owner": "Tw1sT-Official",
+      "name": "Void-Singularity",
+      "title": "Void Singularity",
+      "category": "games",
+      "typeLabel": "Game",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/Void-Singularity",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-21T13:44:24Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/Tw1sT",
+      "owner": "Tw1sT-Official",
+      "name": "Tw1sT",
+      "title": "Tw1sT",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Official Tw1sT Website Repository",
+      "url": "https://github.com/Tw1sT-Official/Tw1sT",
+      "homepage": "https://tw1st-hub-official.vercel.app",
+      "stars": 0,
+      "updatedAt": "2026-12-21T13:34:11Z",
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/Tw1sT-Intro",
+      "owner": "Tw1sT-Official",
+      "name": "Tw1sT-Intro",
+      "title": "Tw1sT Intro",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Open-source JavaScript repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/Tw1sT-Intro",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-21T13:01:51Z",
+      "tags": [
+        "JavaScript"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/Bathala-IDE",
+      "owner": "Tw1sT-Official",
+      "name": "Bathala-IDE",
+      "title": "Bathala IDE",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/Bathala-IDE",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-21T10:29:02Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/Da-Byte",
+      "owner": "Tw1sT-Official",
+      "name": "Da-Byte",
+      "title": "Da Byte",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/Da-Byte",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-21T10:25:18Z",
+      "tags": [
+        "Dart"
+      ]
+    },
+    {
+      "fullName": "QuadCore-023/Rent-A-Wheel",
+      "owner": "QuadCore-023",
+      "name": "Rent-A-Wheel",
+      "title": "Rent A Wheel",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "TypeScript",
+      "description": "Open-source TypeScript repository under QuadCore-023.",
+      "url": "https://github.com/QuadCore-023/Rent-A-Wheel",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-21T09:45:46Z",
+      "tags": [
+        "TypeScript"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/Portfolio",
+      "owner": "JoshEndriga",
+      "name": "Portfolio",
+      "title": "Portfolio",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Open-source JavaScript repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/Portfolio",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-21T03:22:24Z",
+      "tags": [
+        "JavaScript"
+      ]
+    },
     {
       "fullName": "JoshEndriga/TCU-GATHER",
       "owner": "JoshEndriga",
@@ -124,23 +260,6 @@
       "updatedAt": "2026-12-20T17:37:31Z",
       "tags": [
         "Dart"
-      ]
-    },
-    {
-      "fullName": "JoshEndriga/Portfolio",
-      "owner": "JoshEndriga",
-      "name": "Portfolio",
-      "title": "Portfolio",
-      "category": "web",
-      "typeLabel": "Website",
-      "stack": "JavaScript",
-      "description": "Open-source JavaScript repository under JoshEndriga.",
-      "url": "https://github.com/JoshEndriga/Portfolio",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-12-20T17:00:03Z",
-      "tags": [
-        "JavaScript"
       ]
     },
     {
@@ -292,23 +411,6 @@
       "homepage": "https://pixel-fuse-ph.vercel.app",
       "stars": 0,
       "updatedAt": "2026-10-18T17:06:30Z",
-      "tags": [
-        "TypeScript"
-      ]
-    },
-    {
-      "fullName": "Tw1sT-Official/Tw1sTHubOfficial",
-      "owner": "Tw1sT-Official",
-      "name": "Tw1sTHubOfficial",
-      "title": "Tw1sTHubOfficial",
-      "category": "web",
-      "typeLabel": "Website",
-      "stack": "TypeScript",
-      "description": "Official Tw1sT Website Repository",
-      "url": "https://github.com/Tw1sT-Official/Tw1sTHubOfficial",
-      "homepage": "https://tw1st-hub-official.vercel.app",
-      "stars": 0,
-      "updatedAt": "2026-09-24T21:30:05Z",
       "tags": [
         "TypeScript"
       ]
