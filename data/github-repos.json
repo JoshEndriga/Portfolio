@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-22T17:22:54.378606+00:00",
+  "syncedAt": "2026-12-22T17:35:13.359441+00:00",
   "accounts": [
     "JoshEndriga",
     "Tw1sT-Official",
@@ -19,9 +19,26 @@
       "url": "https://github.com/JoshEndriga/Portfolio",
       "homepage": "",
       "stars": 0,
-      "updatedAt": "2026-12-22T17:22:37Z",
+      "updatedAt": "2026-12-22T17:34:58Z",
       "tags": [
         "JavaScript"
+      ]
+    },
+    {
+      "fullName": "Tw1sT-Official/izTIME",
+      "owner": "Tw1sT-Official",
+      "name": "izTIME",
+      "title": "izTIME",
+      "category": "mobile",
+      "typeLabel": "Mobile App",
+      "stack": "Dart",
+      "description": "Open-source Dart repository under Tw1sT-Official.",
+      "url": "https://github.com/Tw1sT-Official/izTIME",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-22T17:31:12Z",
+      "tags": [
+        "Dart"
       ]
     },
     {
@@ -36,7 +53,7 @@
       "url": "https://github.com/Tw1sT-Official/Tw1sT",
       "homepage": "https://tw1st-official.vercel.app",
       "stars": 0,
-      "updatedAt": "2026-12-22T17:22:00Z",
+      "updatedAt": "2026-12-22T17:25:08Z",
       "tags": [
         "JavaScript"
       ]
@@ -241,23 +258,6 @@
       "homepage": "",
       "stars": 0,
       "updatedAt": "2026-12-20T17:39:35Z",
-      "tags": [
-        "Dart"
-      ]
-    },
-    {
-      "fullName": "Tw1sT-Official/izTIME",
-      "owner": "Tw1sT-Official",
-      "name": "izTIME",
-      "title": "izTIME",
-      "category": "mobile",
-      "typeLabel": "Mobile App",
-      "stack": "Dart",
-      "description": "Open-source Dart repository under Tw1sT-Official.",
-      "url": "https://github.com/Tw1sT-Official/izTIME",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-12-20T17:38:48Z",
       "tags": [
         "Dart"
       ]
