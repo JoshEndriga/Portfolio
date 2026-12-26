@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-25T03:59:49.751519+00:00",
+  "syncedAt": "2026-12-26T03:58:30.283445+00:00",
   "accounts": [
     "JoshEndriga",
     "Tw1sT-Official",
@@ -19,9 +19,26 @@
       "url": "https://github.com/Tw1sT-Official/Void_Space",
       "homepage": "",
       "stars": 0,
-      "updatedAt": "2026-12-24T14:46:47Z",
+      "updatedAt": "2026-12-25T23:34:53Z",
       "tags": [
         "Dart"
+      ]
+    },
+    {
+      "fullName": "JoshEndriga/Portfolio",
+      "owner": "JoshEndriga",
+      "name": "Portfolio",
+      "title": "Portfolio",
+      "category": "web",
+      "typeLabel": "Website",
+      "stack": "JavaScript",
+      "description": "Open-source JavaScript repository under JoshEndriga.",
+      "url": "https://github.com/JoshEndriga/Portfolio",
+      "homepage": "",
+      "stars": 0,
+      "updatedAt": "2026-12-25T03:59:50Z",
+      "tags": [
+        "JavaScript"
       ]
     },
     {
@@ -54,23 +71,6 @@
       "homepage": "https://tw1st-official.vercel.app",
       "stars": 0,
       "updatedAt": "2026-12-24T13:39:39Z",
-      "tags": [
-        "JavaScript"
-      ]
-    },
-    {
-      "fullName": "JoshEndriga/Portfolio",
-      "owner": "JoshEndriga",
-      "name": "Portfolio",
-      "title": "Portfolio",
-      "category": "web",
-      "typeLabel": "Website",
-      "stack": "JavaScript",
-      "description": "Open-source JavaScript repository under JoshEndriga.",
-      "url": "https://github.com/JoshEndriga/Portfolio",
-      "homepage": "",
-      "stars": 0,
-      "updatedAt": "2026-12-24T04:20:43Z",
       "tags": [
         "JavaScript"
       ]
